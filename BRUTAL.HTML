@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banda Folk</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #3e2723, #5d4037, #8d6e63);
+            background-attachment: fixed;
+            font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+            color: #f5f5f5;
+            line-height: 1.8;
+        }
+
+        header {
+            text-align: center;
+            background-color: rgba(0, 0, 0, 0.3);
+            padding: 60px;        
+            margin: 30px auto;      
+            border: 4px double #d4af37; 
+            max-width: 80%;
+            border-radius: 10px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: #d4af37; /* Cor dourada para destaque */
+            text-shadow: 2px 2px 8px #000;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h2 {
+            border-left: 5px solid #d4af37;
+            padding-left: 15px;
+            color: #ffecb3;
+        }
+
+        .membros-lista {
+            list-style-type: ' * ';
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px 40px;
+            border-radius: 5px;
+            font-style: italic;
+        }
+
+        .membros-lista li {
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+       
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin-top: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        th {
+            background-color: #d4af37;
+            color: #3e2723;
+            padding: 15px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        td {
+            padding: 12px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid #d4af37;
+            text-align: center;
+        }
+
+        
+        tr:hover td {
+            background-color: rgba(212, 175, 55, 0.2);
+            transition: 0.3s;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Folk Music</h1>
+        <p>Membros e Turnês</p>
+    </header>
+
+    <div class="container">
+        <h2>Sobre a Banda</h2>
+        <p>Nascida nas montanhas do Himalaia, a <strong>Folk Music</strong> resgata a essência do folk tradicional misturando violões de aço, banjos e letras que falam sobre a conexão com a natureza e o tempo.</p>
+
+        <h3>Os Membros:</h3>
+        <ul class="membros-lista">
+            <li>Guilherme Torres — Voz e Violão de 12 cordas</li>
+            <li>Julio Gabriel — Violino e Backing Vocal</li>
+            <li>Alex Michel — Sanfona e Percussão</li>
+            <li>Nicholas Paiva — Contrabaixo acústico</li>
+        </ul>
+
+        <hr style="border: 0; border-top: 1px solid #d4af37; margin: 40px 0;">
+
+        <h2>Agenda de Turnê - Outono 2026</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Cidade</th>
+                    <th>Local</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>12 de Abril</td>
+                    <td>Recife / PE</td>
+                    <td>Teatro Municipal</td>
+                </tr>
+                <tr>
+                    <td>18 de Abril</td>
+                    <td>Arco Verde / PE</td>
+                    <td>Festival de Inverno</td>
+                </tr>
+                <tr>
+                    <td>25 de Abril</td>
+                    <td>Jaboatão / PE</td>
+                    <td>Auditório da Floresta</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        &copy; 2026 Folk Music. <br>
+    </footer>
+
+</body>
+</html>
